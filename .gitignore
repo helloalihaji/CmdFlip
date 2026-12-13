@@ -1,0 +1,5 @@
+build/
+.build/
+node_modules/
+Resources/Sounds/
+.DS_Store

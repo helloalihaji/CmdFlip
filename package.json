@@ -1,0 +1,13 @@
+{
+  "name": "cmdflip",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "macOS double-Command language switcher powered by Cuelume interaction sounds",
+  "scripts": {
+    "render-sounds": "node scripts/render-cuelume.mjs"
+  },
+  "dependencies": {
+    "cuelume": "^0.2.8"
+  }
+}
