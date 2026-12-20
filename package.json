@@ -3,7 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "macOS double-Command language switcher powered by Cuelume interaction sounds",
+  "description": "macOS single-tap Right Command language switcher powered by Cuelume interaction sounds",
+  "license": "MIT",
+  "author": "Alireza Haji",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/helloalihaji/CmdFlip.git"
+  },
   "scripts": {
     "render-sounds": "node scripts/render-cuelume.mjs"
   },

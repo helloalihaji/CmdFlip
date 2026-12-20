@@ -23,7 +23,7 @@
     <key>LSUIElement</key>
     <true/>
     <key>NSAccessibilityUsageDescription</key>
-    <string>CmdFlip uses Accessibility to detect when you focus or click a text input and place the 0.5s language indicator right under the blinking text cursor.</string>
+    <string>CmdFlip uses Accessibility to find the focused text field and show a small English-layout dot just under the text cursor.</string>
     <key>NSSupportsAutomaticTermination</key>
     <false/>
 </dict>
